@@ -1,0 +1,16 @@
+{
+  "name": "vg-web-toolkit",
+  "version": "0.1.0",
+  "description": "Agent skills for modern web development, from planning, design and implementation to APIs, databases, testing, security, documentation and deployment readiness.",
+  "author": {
+    "name": "Vitaliy Galata"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VG Web Toolkit",
+    "shortDescription": "Skills for modern web development",
+    "longDescription": "Plan, design, implement, review, test and document web applications. Work with APIs, databases, security and deployment within the project's existing stack.",
+    "developerName": "Vitaliy Galata",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vg-marketplace",
+  "interface": {
+    "displayName": "VG Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "vg-web-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vg-web-toolkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

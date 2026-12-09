@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Best Practices"
+  short_description: "Review web code for defensive security"
+  default_prompt: "Use $security-best-practices to review the changed trust boundaries and recommend focused fixes."
