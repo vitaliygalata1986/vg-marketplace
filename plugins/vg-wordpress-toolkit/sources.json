@@ -1,0 +1,162 @@
+{
+  "upstreams": {
+    "wordpress": {
+      "repository": "WordPress/agent-skills",
+      "revision": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+      "author": "WordPress Contributors",
+      "license": "GPL-2.0-or-later",
+      "notice": "licenses/wordpress.txt"
+    },
+    "woocommerce": {
+      "repository": "woocommerce/woocommerce",
+      "revision": "aada54f1a9169e352e1bb32be99a5949dbafe6d7",
+      "author": "WooCommerce Contributors",
+      "license": "GPL-2.0-or-later",
+      "notice": "licenses/woocommerce.txt"
+    },
+    "lonsdale": {
+      "repository": "Lonsdale201/wp-agent-skills",
+      "revision": "7eac3b10c3b5ace12908c3616d3b3b985942d771",
+      "author": "Soczó Kristóf, Lonsdale201 and wp-agent-skills contributors",
+      "license": "MIT",
+      "notice": "licenses/lonsdale.txt"
+    },
+    "security": {
+      "repository": "wpultimatesecurity/wordpress-security-skills",
+      "revision": "a0ba3ab3d524f033e2c985a771f22577b6f4bda8",
+      "author": "Rizvi",
+      "license": "MIT",
+      "notice": "licenses/security.txt"
+    }
+  },
+  "adaptations": {
+    "wp-project-triage": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-project-triage"
+      },
+      {
+        "source": "wordpress",
+        "path": "skills/wordpress-router"
+      }
+    ],
+    "wp-plugin-development": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-plugin-development"
+      }
+    ],
+    "wp-block-themes": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-block-themes"
+      }
+    ],
+    "wp-block-development": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-block-development"
+      }
+    ],
+    "wp-interactivity-api": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-interactivity-api"
+      }
+    ],
+    "wp-rest-api": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-rest-api"
+      }
+    ],
+    "wp-wpcli-and-ops": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-wpcli-and-ops"
+      }
+    ],
+    "wp-performance": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-performance"
+      },
+      {
+        "source": "woocommerce",
+        "path": ".ai/skills/woocommerce-performance"
+      }
+    ],
+    "php-code-style": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-phpstan"
+      }
+    ],
+    "wp-testing": [
+      {
+        "source": "wordpress",
+        "path": "skills/wp-playground"
+      },
+      {
+        "source": "wordpress",
+        "path": "skills/wp-env"
+      }
+    ],
+    "woocommerce-store-api": [
+      {
+        "source": "woocommerce",
+        "path": ".ai/skills/woocommerce-store-api"
+      }
+    ],
+    "wp-classic-themes": [
+      {
+        "source": "lonsdale",
+        "path": "theme-development/classic-template-hierarchy"
+      },
+      {
+        "source": "lonsdale",
+        "path": "theme-development/classic-theme-loop-template-parts"
+      },
+      {
+        "source": "lonsdale",
+        "path": "theme-development/classic-theme-structure"
+      }
+    ],
+    "wp-acf-development": [
+      {
+        "source": "lonsdale",
+        "path": "acf/acf-field-group-development"
+      },
+      {
+        "source": "lonsdale",
+        "path": "acf/acf-pro-complex-fields"
+      },
+      {
+        "source": "lonsdale",
+        "path": "acf/acf-relational-fields"
+      },
+      {
+        "source": "lonsdale",
+        "path": "acf/acf-pro-options-pages"
+      },
+      {
+        "source": "lonsdale",
+        "path": "acf/acf-value-storage-frontend"
+      }
+    ],
+    "wp-security": [
+      {
+        "source": "security",
+        "path": "skills/capability-permission-checks"
+      },
+      {
+        "source": "security",
+        "path": "skills/file-upload-security"
+      },
+      {
+        "source": "security",
+        "path": "skills/nonces-csrf-protection"
+      }
+    ]
+  }
+}

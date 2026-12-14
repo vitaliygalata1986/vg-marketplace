@@ -1,314 +1,33 @@
-# VG Web Toolkit
+[English](README.md) | [Українська](README.uk.md)
 
-VG Web Toolkit is a Codex plugin by Vitaliy Galata for planning, building, reviewing, testing, and preparing web projects for release. VG Marketplace is the repository-local catalog that makes the plugin discoverable in Codex.
+# VG Marketplace
 
-The toolkit covers HTML, CSS, browser JavaScript, TypeScript, React, Next.js, Node.js, REST and OpenAPI, PostgreSQL, MongoDB, Git, Figma, and Playwright. The skills use the stack and tools already available to each project.
+Vitaliy Galata maintains two independent Codex plugins in one marketplace. Install either plugin or use both. The 42 skills use the project’s existing stack and tooling.
 
-## Skills
+| Plugin | Version | Skills | Focus |
+| --- | --- | --- | --- |
+| [VG Web Toolkit](plugins/vg-web-toolkit/.codex-plugin/plugin.json) | 0.1.0 | 23 | Plan, build, review, test and document web applications |
+| [VG WordPress Toolkit](plugins/vg-wordpress-toolkit/.codex-plugin/plugin.json) | 0.1.0 | 19 | Build and maintain WordPress sites, plugins and stores |
 
-| Category | Skill | Use |
-| --- | --- | --- |
-| Language | [javascript-code-style](plugins/vg-web-toolkit/skills/javascript-code-style/SKILL.md) | Browser and Node.js modules, asynchronous behavior, and errors |
-| Language | [typescript-best-practices](plugins/vg-web-toolkit/skills/typescript-best-practices/SKILL.md) | Type safety, narrowing, and runtime boundaries |
-| React | [vercel-react-best-practices](plugins/vg-web-toolkit/skills/vercel-react-best-practices/SKILL.md) | Rendering, data fetching, and bundle performance |
-| Next.js | [nextjs-best-practices](plugins/vg-web-toolkit/skills/nextjs-best-practices/SKILL.md) | Version-specific routing, caching, server behavior, and metadata |
-| Design | [figma-design-to-code](plugins/vg-web-toolkit/skills/figma-design-to-code/SKILL.md) | Translate a design into responsive code and compare it in a browser |
-| PostgreSQL | [supabase-postgres-best-practices](plugins/vg-web-toolkit/skills/supabase-postgres-best-practices/SKILL.md) | SQL, schemas, indexes, migration safety, and connection pools |
-| MongoDB | [mongodb-schema-design](plugins/vg-web-toolkit/skills/mongodb-schema-design/SKILL.md) | Document modeling, validation, and schema evolution |
-| MongoDB | [mongodb-query-optimizer](plugins/vg-web-toolkit/skills/mongodb-query-optimizer/SKILL.md) | Query plans, aggregation, and indexes |
-| MongoDB | [mongodb-connection](plugins/vg-web-toolkit/skills/mongodb-connection/SKILL.md) | Driver lifecycle, connection reuse, timeouts, and pools |
-| API | [api-and-interface-design](plugins/vg-web-toolkit/skills/api-and-interface-design/SKILL.md) | Design REST behavior and compatibility |
-| API | [openapi](plugins/vg-web-toolkit/skills/openapi/SKILL.md) | Keep a machine-readable REST contract accurate |
-| Workflow | [project planning and task breakdown](plugins/vg-web-toolkit/skills/planning-and-task-breakdown/SKILL.md) | Scope, dependencies, implementation order, and acceptance criteria |
-| Workflow | [code-review](plugins/vg-web-toolkit/skills/code-review/SKILL.md) | Review a concrete diff and rank findings |
-| Workflow | [commit](plugins/vg-web-toolkit/skills/commit/SKILL.md) | Create an authorized local Git commit |
-| Workflow | [standup](plugins/vg-web-toolkit/skills/standup/SKILL.md) | Summarize verified changes from Git history |
-| Testing | [testing](plugins/vg-web-toolkit/skills/testing/SKILL.md) | Plan and execute focused unit, integration, API, and E2E tests |
-| Testing | [playwright-verification](plugins/vg-web-toolkit/skills/playwright-verification/SKILL.md) | Verify browser behavior, layout, and visible results |
-| Quality | [security-best-practices](plugins/vg-web-toolkit/skills/security-best-practices/SKILL.md) | Defensive web security review |
-| Quality | [accessibility](plugins/vg-web-toolkit/skills/accessibility/SKILL.md) | Accessibility checks and WCAG guidance |
-| Quality | [seo](plugins/vg-web-toolkit/skills/seo/SKILL.md) | Technical SEO for pages intended for indexing |
-| Quality | [performance](plugins/vg-web-toolkit/skills/performance/SKILL.md) | Measure and diagnose browser performance |
-| Release | [deployment](plugins/vg-web-toolkit/skills/deployment/SKILL.md) | Verify production build, configuration, and release readiness |
-| Documentation | [documentation-and-adrs](plugins/vg-web-toolkit/skills/documentation-and-adrs/SKILL.md) | Maintain READMEs, architecture decisions, setup, and usage guides |
-
-See [SKILLS.md](SKILLS.md) for activation rules, dependencies, source revisions, and adaptations. [Third-party notices](THIRD_PARTY_NOTICES.md) records redistribution terms.
-
-## Repository structure
-
-The [marketplace catalog](.agents/plugins/marketplace.json) points to the [plugin manifest](plugins/vg-web-toolkit/.codex-plugin/plugin.json). Each skill has its own directory under `plugins/vg-web-toolkit/skills/`. Resources and license files sit with the skill that uses them.
-
-<details>
-<summary>Complete repository tree</summary>
-
-```text
-.
-├── .agents
-│   └── plugins
-│       └── marketplace.json
-├── plugins
-│   └── vg-web-toolkit
-│       ├── .codex-plugin
-│       │   └── plugin.json
-│       └── skills
-│           ├── accessibility
-│           │   ├── references
-│           │   │   ├── A11Y-PATTERNS.md
-│           │   │   ├── AUDIT-GUIDE.md
-│           │   │   └── WCAG.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── api-and-interface-design
-│           │   ├── references
-│           │   │   └── REST-PATTERNS.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── code-review
-│           │   ├── agents
-│           │   │   └── openai.yaml
-│           │   ├── references
-│           │   │   └── review-checklist.md
-│           │   ├── scripts
-│           │   │   ├── static_checks.py
-│           │   │   └── test_static_checks.py
-│           │   └── SKILL.md
-│           ├── commit
-│           │   └── SKILL.md
-│           ├── deployment
-│           │   └── SKILL.md
-│           ├── documentation-and-adrs
-│           │   ├── references
-│           │   │   ├── ADR.md
-│           │   │   └── MAINTENANCE.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── figma-design-to-code
-│           │   └── SKILL.md
-│           ├── javascript-code-style
-│           │   └── SKILL.md
-│           ├── mongodb-connection
-│           │   ├── references
-│           │   │   └── monitoring-guide.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── mongodb-query-optimizer
-│           │   ├── references
-│           │   │   ├── aggregation-optimization.md
-│           │   │   ├── antipattern-examples.md
-│           │   │   ├── core-indexing-principles.md
-│           │   │   └── update-query-examples.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── mongodb-schema-design
-│           │   ├── references
-│           │   │   ├── antipattern-excessive-lookups.md
-│           │   │   ├── antipattern-unnecessary-collections.md
-│           │   │   ├── antipattern-unnecessary-indexes.md
-│           │   │   ├── fundamental-document-model.md
-│           │   │   ├── fundamental-document-size.md
-│           │   │   ├── fundamental-embed-vs-reference.md
-│           │   │   ├── fundamental-schema-validation.md
-│           │   │   ├── pattern-approximation.md
-│           │   │   ├── pattern-archive.md
-│           │   │   ├── pattern-attribute.md
-│           │   │   ├── pattern-bucket.md
-│           │   │   ├── pattern-computed.md
-│           │   │   ├── pattern-document-versioning.md
-│           │   │   ├── pattern-extended-reference.md
-│           │   │   ├── pattern-outlier.md
-│           │   │   ├── pattern-polymorphic.md
-│           │   │   ├── pattern-schema-versioning.md
-│           │   │   ├── pattern-time-series-collections.md
-│           │   │   ├── source-query-stats.md
-│           │   │   └── source-slow-query-logs.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── nextjs-best-practices
-│           │   └── SKILL.md
-│           ├── openapi
-│           │   ├── agents
-│           │   │   └── openai.yaml
-│           │   └── SKILL.md
-│           ├── performance
-│           │   ├── references
-│           │   │   ├── MEASUREMENT.md
-│           │   │   ├── OPTIMIZATION.md
-│           │   │   └── RUM.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── planning-and-task-breakdown
-│           │   ├── references
-│           │   │   └── TASK-TEMPLATE.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── playwright-verification
-│           │   └── SKILL.md
-│           ├── security-best-practices
-│           │   ├── agents
-│           │   │   └── openai.yaml
-│           │   ├── references
-│           │   │   ├── javascript-express-web-server-security.md
-│           │   │   ├── javascript-general-web-frontend-security.md
-│           │   │   ├── javascript-typescript-nextjs-web-server-security.md
-│           │   │   └── javascript-typescript-react-web-frontend-security.md
-│           │   ├── LICENSE.txt
-│           │   └── SKILL.md
-│           ├── seo
-│           │   ├── references
-│           │   │   ├── STRUCTURED-DATA.md
-│           │   │   └── TECHNICAL-SEO.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── standup
-│           │   └── SKILL.md
-│           ├── supabase-postgres-best-practices
-│           │   ├── references
-│           │   │   ├── _sections.md
-│           │   │   ├── advanced-full-text-search.md
-│           │   │   ├── advanced-jsonb-indexing.md
-│           │   │   ├── conn-idle-timeout.md
-│           │   │   ├── conn-limits.md
-│           │   │   ├── conn-pooling.md
-│           │   │   ├── conn-prepared-statements.md
-│           │   │   ├── data-batch-inserts.md
-│           │   │   ├── data-n-plus-one.md
-│           │   │   ├── data-pagination.md
-│           │   │   ├── data-upsert.md
-│           │   │   ├── lock-advisory.md
-│           │   │   ├── lock-deadlock-prevention.md
-│           │   │   ├── lock-short-transactions.md
-│           │   │   ├── lock-skip-locked.md
-│           │   │   ├── monitor-explain-analyze.md
-│           │   │   ├── monitor-pg-stat-statements.md
-│           │   │   ├── monitor-vacuum-analyze.md
-│           │   │   ├── query-composite-indexes.md
-│           │   │   ├── query-covering-indexes.md
-│           │   │   ├── query-index-types.md
-│           │   │   ├── query-missing-indexes.md
-│           │   │   ├── query-partial-indexes.md
-│           │   │   ├── schema-constraints.md
-│           │   │   ├── schema-data-types.md
-│           │   │   ├── schema-foreign-key-indexes.md
-│           │   │   ├── schema-lowercase-identifiers.md
-│           │   │   ├── schema-partitioning.md
-│           │   │   ├── schema-primary-keys.md
-│           │   │   ├── security-privileges.md
-│           │   │   ├── security-rls-basics.md
-│           │   │   └── security-rls-performance.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── testing
-│           │   ├── references
-│           │   │   └── typescript.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           ├── typescript-best-practices
-│           │   ├── references
-│           │   │   └── patterns.md
-│           │   ├── LICENSE
-│           │   └── SKILL.md
-│           └── vercel-react-best-practices
-│               ├── rules
-│               │   ├── _sections.md
-│               │   ├── _template.md
-│               │   ├── advanced-effect-event-deps.md
-│               │   ├── advanced-event-handler-refs.md
-│               │   ├── advanced-init-once.md
-│               │   ├── advanced-use-latest.md
-│               │   ├── async-api-routes.md
-│               │   ├── async-cheap-condition-before-await.md
-│               │   ├── async-defer-await.md
-│               │   ├── async-dependencies.md
-│               │   ├── async-parallel.md
-│               │   ├── async-suspense-boundaries.md
-│               │   ├── bundle-analyzable-paths.md
-│               │   ├── bundle-barrel-imports.md
-│               │   ├── bundle-conditional.md
-│               │   ├── bundle-defer-third-party.md
-│               │   ├── bundle-dynamic-imports.md
-│               │   ├── bundle-preload.md
-│               │   ├── client-event-listeners.md
-│               │   ├── client-localstorage-schema.md
-│               │   ├── client-passive-event-listeners.md
-│               │   ├── client-swr-dedup.md
-│               │   ├── js-batch-dom-css.md
-│               │   ├── js-cache-function-results.md
-│               │   ├── js-cache-property-access.md
-│               │   ├── js-cache-storage.md
-│               │   ├── js-combine-iterations.md
-│               │   ├── js-early-exit.md
-│               │   ├── js-flatmap-filter.md
-│               │   ├── js-hoist-regexp.md
-│               │   ├── js-index-maps.md
-│               │   ├── js-length-check-first.md
-│               │   ├── js-min-max-loop.md
-│               │   ├── js-request-idle-callback.md
-│               │   ├── js-set-map-lookups.md
-│               │   ├── js-tosorted-immutable.md
-│               │   ├── rendering-activity.md
-│               │   ├── rendering-animate-svg-wrapper.md
-│               │   ├── rendering-conditional-render.md
-│               │   ├── rendering-content-visibility.md
-│               │   ├── rendering-hoist-jsx.md
-│               │   ├── rendering-hydration-no-flicker.md
-│               │   ├── rendering-hydration-suppress-warning.md
-│               │   ├── rendering-resource-hints.md
-│               │   ├── rendering-script-defer-async.md
-│               │   ├── rendering-svg-precision.md
-│               │   ├── rendering-usetransition-loading.md
-│               │   ├── rerender-defer-reads.md
-│               │   ├── rerender-dependencies.md
-│               │   ├── rerender-derived-state-no-effect.md
-│               │   ├── rerender-derived-state.md
-│               │   ├── rerender-functional-setstate.md
-│               │   ├── rerender-lazy-state-init.md
-│               │   ├── rerender-memo-with-default-value.md
-│               │   ├── rerender-memo.md
-│               │   ├── rerender-move-effect-to-event.md
-│               │   ├── rerender-no-inline-components.md
-│               │   ├── rerender-simple-expression-in-memo.md
-│               │   ├── rerender-split-combined-hooks.md
-│               │   ├── rerender-transitions.md
-│               │   ├── rerender-use-deferred-value.md
-│               │   ├── rerender-use-ref-transient-values.md
-│               │   ├── server-after-nonblocking.md
-│               │   ├── server-auth-actions.md
-│               │   ├── server-cache-lru.md
-│               │   ├── server-cache-react.md
-│               │   ├── server-dedup-props.md
-│               │   ├── server-hoist-static-io.md
-│               │   ├── server-no-shared-module-state.md
-│               │   ├── server-parallel-fetching.md
-│               │   ├── server-parallel-nested-fetching.md
-│               │   └── server-serialization.md
-│               ├── AGENTS.md
-│               ├── LICENSE
-│               ├── README.md
-│               ├── SKILL.md
-│               └── metadata.json
-├── scripts
-│   └── validate.py
-├── CHANGELOG.md
-├── README.md
-├── SKILLS.md
-└── THIRD_PARTY_NOTICES.md
-```
-
-</details>
+[Skill catalog, activation and sources](SKILLS.md) · [Licenses](THIRD_PARTY_NOTICES.md) · [Changelog](CHANGELOG.md)
 
 ## Local installation
 
-Use a recent Codex CLI or the Codex surface in the ChatGPT desktop app. From the root of your local copy, register the catalog and install the plugin:
+From the repository root, register the [marketplace](.agents/plugins/marketplace.json) once and list its plugins. Skip registration if the same local source is already configured.
 
 ```bash
 codex plugin marketplace add "$PWD"
 codex plugin list --marketplace vg-marketplace --available --json
+```
+
+Run the line for each plugin you want. Start a new session afterwards and check the skill picker.
+
+```bash
+codex plugin add vg-wordpress-toolkit@vg-marketplace
 codex plugin add vg-web-toolkit@vg-marketplace
 ```
 
-These commands register and install the local package in your Codex environment. In the desktop app, open this repository as a project, restart the app if needed, and open **Plugins → VG Marketplace → VG Web Toolkit → Install**. A repository-local marketplace is also discoverable from supported desktop clients when the repository is open. Start a new session after installation and use the skill picker to verify the skills are available.
-
-To check discovery from this directory before installation, use session-only marketplace settings:
+For discovery without registration, use session-only settings from the repository root.
 
 ```bash
 codex plugin list \
@@ -317,57 +36,108 @@ codex plugin list \
   --marketplace vg-marketplace --available --json
 ```
 
-The discovery command was checked with Codex CLI 0.175.0. For the install surface and local path behavior, see [OpenAI's packaging guide](https://developers.openai.com/plugins/build/plugins).
+## Updates
 
-## Updating a local installation
-
-Update the files in the registered local source and start a new Codex session. In the desktop app, restart to pick up changes. If an installed copy still reflects old files, reinstall from the same source:
+For a local source, update the checkout and restart Codex. For a registered Git source, refresh the snapshot with `codex plugin marketplace upgrade vg-marketplace`. If a cached plugin remains stale, reinstall only the affected plugin from the updated source. The example refreshes WordPress. Substitute `vg-web-toolkit` to refresh Web.
 
 ```bash
-codex plugin remove vg-web-toolkit@vg-marketplace
-codex plugin add vg-web-toolkit@vg-marketplace
+codex plugin remove vg-wordpress-toolkit@vg-marketplace
+codex plugin add vg-wordpress-toolkit@vg-marketplace
 ```
 
-For a marketplace registered from a Git URL, refresh its snapshot first with `codex plugin marketplace upgrade vg-marketplace`. Use a new plugin version when distributing a release.
+## Using both plugins
 
-## Using the skills
+- Implement a Figma frame as a classic PHP theme. Use `wp-figma-to-theme` and `wp-classic-themes` for editable sections, `figma-design-to-code` for design context and `playwright-verification` for viewport comparisons.
+- Connect Next.js to WordPress. Apply `wp-rest-api` to permissions and response fields and `nextjs-best-practices` to client routing and cache behavior.
+- Profile a slow catalog. Combine `wp-performance` for server queries with `performance` for browser traces.
 
-Type `$` in Codex and select the installed skill, or describe the job and let Codex choose an applicable skill. The relevant workflow is selected from both the task and the affected project stack.
+Skills are selected by task and project evidence. Both plugins work without MCP. Use configured Figma, Playwright, GitHub, Context7 or WordPress tools only with appropriate access. Use local files, approved exports or available runners otherwise. Neither plugin installs dependencies, connects accounts or authorizes production changes.
 
-- “Use VG Web Toolkit to review my working changes. Give severity-ranked findings with file locations.”
-- “Use `openapi` to update the contract for these changed route handlers and check the documented responses.”
-- “Implement this Figma frame using the existing components and compare the mobile and desktop layouts. Use the supplied export if the file is restricted.”
-- “Check whether this Node.js project is ready for its existing Docker deployment and run the local production build.”
+## VG WordPress Toolkit
 
-## Skills, plugins, MCP, and project instructions
+WordPress, PHP, MySQL, MariaDB, HTML5, CSS3, JavaScript, REST API, ACF Free/PRO, WooCommerce, Gutenberg, Interactivity API, WP-CLI, Composer, WPCS, PHP_CodeSniffer, PHPStan, PHPUnit, Playground, wp-env.
 
-| Concept | Role |
-| --- | --- |
-| Skill | Task-specific guidance in `SKILL.md`, with optional examples, scripts, and references |
-| Plugin | A package that exposes skills and can also bundle integrations, hooks, or other capabilities |
-| Marketplace | A catalog that points Codex to plugin packages and defines availability |
-| MCP | An optional connection to tools or data. Examples include Figma, Playwright, shadcn, Context7, GitHub, Supabase, and Vercel |
-| `AGENTS.md` | Repository or directory guidance for work in that scope, including conventions and required checks |
+| Category | Skill | Use |
+| --- | --- | --- |
+| Architecture | [wp-project-triage](plugins/vg-wordpress-toolkit/skills/wp-project-triage/SKILL.md) | Classify mixed WordPress trees and route ambiguous work |
+| Plugins | [wp-plugin-development](plugins/vg-wordpress-toolkit/skills/wp-plugin-development/SKILL.md) | Custom and must-use plugins, settings, hooks and CPTs |
+| API | [wp-rest-api](plugins/vg-wordpress-toolkit/skills/wp-rest-api/SKILL.md) | WordPress REST routes, permissions and headless contracts |
+| Themes | [wp-block-themes](plugins/vg-wordpress-toolkit/skills/wp-block-themes/SKILL.md) | Block templates, Site Editor and theme.json |
+| Blocks | [wp-block-development](plugins/vg-wordpress-toolkit/skills/wp-block-development/SKILL.md) | Gutenberg block registration, rendering and migrations |
+| Blocks | [wp-interactivity-api](plugins/vg-wordpress-toolkit/skills/wp-interactivity-api/SKILL.md) | Interactivity API directives, state and hydration |
+| Operations | [wp-wpcli-and-ops](plugins/vg-wordpress-toolkit/skills/wp-wpcli-and-ops/SKILL.md) | WP-CLI, multisite, cron and cache operations |
+| Performance | [wp-performance](plugins/vg-wordpress-toolkit/skills/wp-performance/SKILL.md) | WordPress latency, queries, caches and store bottlenecks |
+| Commerce | [woocommerce-store-api](plugins/vg-wordpress-toolkit/skills/woocommerce-store-api/SKILL.md) | Store API contracts, cart sessions and variations |
+| Themes | [wp-classic-themes](plugins/vg-wordpress-toolkit/skills/wp-classic-themes/SKILL.md) | Classic PHP themes, template hierarchy, The Loop and assets |
+| Content | [wp-acf-development](plugins/vg-wordpress-toolkit/skills/wp-acf-development/SKILL.md) | ACF groups, Local JSON, PHP and editable sections |
+| PHP | [php-code-style](plugins/vg-wordpress-toolkit/skills/php-code-style/SKILL.md) | WordPress coding standards, typing and PHPStan |
+| Security | [wp-security](plugins/vg-wordpress-toolkit/skills/wp-security/SKILL.md) | WordPress permissions, nonces, forms, AJAX and uploads |
+| Testing | [wp-testing](plugins/vg-wordpress-toolkit/skills/wp-testing/SKILL.md) | Verify WordPress, PHP, admin, REST and store behavior |
+| Commerce | [wp-woocommerce-development](plugins/vg-wordpress-toolkit/skills/wp-woocommerce-development/SKILL.md) | Products, checkout, account, orders, HPOS and extensions |
+| Database | [wp-mysql-best-practices](plugins/vg-wordpress-toolkit/skills/wp-mysql-best-practices/SKILL.md) | WP_Query, postmeta, wpdb, indexes and migrations |
+| Operations | [wp-migration](plugins/vg-wordpress-toolkit/skills/wp-migration/SKILL.md) | Site moves, serialized URLs, backups and rollback |
+| Design | [wp-figma-to-theme](plugins/vg-wordpress-toolkit/skills/wp-figma-to-theme/SKILL.md) | Convert Figma designs into editable WordPress themes |
+| SEO | [wp-seo](plugins/vg-wordpress-toolkit/skills/wp-seo/SKILL.md) | Metadata, sitemaps and product schema ownership |
 
-VG Web Toolkit bundles skills. Its manifest requires no MCP server, account connection, or package-manager installation. Individual workflows can use already configured tools with the appropriate project access. When an integration is unavailable, use the workflow's documented fallback and report any missing evidence.
+## VG Web Toolkit
 
-## Adding a skill
+HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, REST, OpenAPI, PostgreSQL, MongoDB, Git, Figma, Playwright.
 
-1. Create `plugins/vg-web-toolkit/skills/<name>/SKILL.md`. Use a lowercase hyphenated directory name and the same frontmatter `name`. Write a focused `description` that identifies the task and applicable stack.
-2. Keep the entrypoint short. Put detailed examples in `references/` and link them where they apply. Add scripts or assets when the workflow needs them.
-3. For upstream material, inspect the pinned source and necessary files before importing. Preserve its license and attribution. Document the source, revision, dependency and changes in [SKILLS.md](SKILLS.md) and [Third-party notices](THIRD_PARTY_NOTICES.md).
-4. Run the package checks and update the catalog table and repository tree in this README. New skill directories are discovered from the plugin's `skills` path. See the [Agent Skills specification](https://agentskills.io/specification).
+| Category | Skill | Use |
+| --- | --- | --- |
+| Workflow | [code-review](plugins/vg-web-toolkit/skills/code-review/SKILL.md) | Review a concrete diff and rank findings |
+| Workflow | [commit](plugins/vg-web-toolkit/skills/commit/SKILL.md) | Create an authorized local Git commit |
+| Testing | [playwright-verification](plugins/vg-web-toolkit/skills/playwright-verification/SKILL.md) | Verify browser behavior, layout, and visible results |
+| Workflow | [standup](plugins/vg-web-toolkit/skills/standup/SKILL.md) | Summarize verified changes from Git history |
+| API | [openapi](plugins/vg-web-toolkit/skills/openapi/SKILL.md) | Keep a machine-readable REST contract accurate |
+| Language | [javascript-code-style](plugins/vg-web-toolkit/skills/javascript-code-style/SKILL.md) | Browser and Node.js modules, asynchronous behavior, and errors |
+| Next.js | [nextjs-best-practices](plugins/vg-web-toolkit/skills/nextjs-best-practices/SKILL.md) | Version-specific routing, caching, server behavior, and metadata |
+| Design | [figma-design-to-code](plugins/vg-web-toolkit/skills/figma-design-to-code/SKILL.md) | Translate a design into responsive code and compare it in a browser |
+| Release | [deployment](plugins/vg-web-toolkit/skills/deployment/SKILL.md) | Verify production build, configuration, and release readiness |
+| React | [vercel-react-best-practices](plugins/vg-web-toolkit/skills/vercel-react-best-practices/SKILL.md) | Rendering, data fetching, and bundle performance |
+| Language | [typescript-best-practices](plugins/vg-web-toolkit/skills/typescript-best-practices/SKILL.md) | Type safety, narrowing, and runtime boundaries |
+| PostgreSQL | [supabase-postgres-best-practices](plugins/vg-web-toolkit/skills/supabase-postgres-best-practices/SKILL.md) | SQL, schemas, indexes, migration safety, and connection pools |
+| MongoDB | [mongodb-schema-design](plugins/vg-web-toolkit/skills/mongodb-schema-design/SKILL.md) | Document modeling, validation, and schema evolution |
+| MongoDB | [mongodb-query-optimizer](plugins/vg-web-toolkit/skills/mongodb-query-optimizer/SKILL.md) | Query plans, aggregation, and indexes |
+| MongoDB | [mongodb-connection](plugins/vg-web-toolkit/skills/mongodb-connection/SKILL.md) | Driver lifecycle, connection reuse, timeouts, and pools |
+| API | [api-and-interface-design](plugins/vg-web-toolkit/skills/api-and-interface-design/SKILL.md) | Design REST behavior and compatibility |
+| Workflow | [planning-and-task-breakdown](plugins/vg-web-toolkit/skills/planning-and-task-breakdown/SKILL.md) | Scope, dependencies, implementation order, and acceptance criteria |
+| Testing | [testing](plugins/vg-web-toolkit/skills/testing/SKILL.md) | Plan and execute focused unit, integration, API, and E2E tests |
+| Quality | [security-best-practices](plugins/vg-web-toolkit/skills/security-best-practices/SKILL.md) | Defensive web security review |
+| Quality | [accessibility](plugins/vg-web-toolkit/skills/accessibility/SKILL.md) | Accessibility checks and WCAG guidance |
+| Quality | [seo](plugins/vg-web-toolkit/skills/seo/SKILL.md) | Technical SEO for pages intended for indexing |
+| Quality | [performance](plugins/vg-web-toolkit/skills/performance/SKILL.md) | Measure and diagnose browser performance |
+| Documentation | [documentation-and-adrs](plugins/vg-web-toolkit/skills/documentation-and-adrs/SKILL.md) | Maintain READMEs, architecture decisions, setup, and usage guides |
 
-## Validation
+## Repository structure
 
-Run from the repository root with Python 3.9 or newer. The structural validator uses PyYAML to parse frontmatter. PyYAML is a development-tool dependency only. The review helper and its tests use Python's standard library and Git.
+```text
+.agents/plugins/marketplace.json
+plugins/
+├── vg-web-toolkit/
+│   ├── .codex-plugin/plugin.json
+│   └── skills/
+└── vg-wordpress-toolkit/
+    ├── .codex-plugin/plugin.json
+    ├── skills/
+    ├── lib/
+    ├── licenses/
+    └── sources.json
+scripts/
+├── validate.py
+└── test_marketplace.py
+```
+
+Each skill has an English `SKILL.md` with a matching directory name, a scoped description and optional references or scripts. When adding a skill, review source and license, record the exact revision, update both catalogs and READMEs, then run the checks. See [OpenAI packaging](https://developers.openai.com/plugins/build/plugins) and the [Agent Skills specification](https://agentskills.io/specification).
+
+## Verification
+
+Use Python 3.9+ and PyYAML for static validation. Node.js runs the WordPress helper tests. The last command uses Codex CLI in a temporary home under the repository. It installs local copies there, checks discovery and runs helpers against synthetic fixtures. It does not invoke a model or operate a live site. If PHP CLI is available, the fixture suite also syntax-checks the bundled PHP examples without executing them.
 
 ```bash
 python3 -B scripts/validate.py
-python3 -B -m unittest discover -s plugins/vg-web-toolkit/skills/code-review/scripts -v
+TMPDIR="$PWD" python3 -B -m unittest discover -s plugins/vg-web-toolkit/skills/code-review/scripts -v
 python3 -B plugins/vg-web-toolkit/skills/code-review/scripts/static_checks.py --worktree
+python3 -B scripts/test_marketplace.py
+python3 -B scripts/test_marketplace.py --codex
 ```
-
-For local smoke testing after installation, start a clean session in each representative project and ask for the relevant task. Confirm selection and output using the [scenario matrix](SKILLS.md#verification-scenarios). Installation and model-driven skill selection are separate from the static checks.
-
-See the [changelog](CHANGELOG.md) for release history.

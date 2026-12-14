@@ -1,6 +1,27 @@
 # Third-Party Notices
 
-The table identifies the upstream licenses of bundled material. Full license texts are stored within the distributed skill directories. [SKILLS.md](SKILLS.md) records the pinned sources and describes changes. The repository has no umbrella license for the VG-authored material.
+Full notices travel with each plugin. [SKILLS.md](SKILLS.md) identifies sources and scope. The repository has no umbrella license for the VG-authored material.
+
+## VG WordPress Toolkit 0.1.0
+
+| Source | Credit | License copy | Pinned Git revision |
+| --- | --- | --- | --- |
+| [WordPress/agent-skills](https://github.com/WordPress/agent-skills/tree/e6d9f2b65f9d18c991c697423268418bf73cd498) | WordPress Contributors | [GPL-2.0-or-later](plugins/vg-wordpress-toolkit/licenses/wordpress.txt) | `e6d9f2b65f9d18c991c697423268418bf73cd498` |
+| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/tree/aada54f1a9169e352e1bb32be99a5949dbafe6d7) | WooCommerce Contributors | [GPL-2.0-or-later](plugins/vg-wordpress-toolkit/licenses/woocommerce.txt) | `aada54f1a9169e352e1bb32be99a5949dbafe6d7` |
+| [Lonsdale201/wp-agent-skills](https://github.com/Lonsdale201/wp-agent-skills/tree/7eac3b10c3b5ace12908c3616d3b3b985942d771) | Soczó Kristóf, Lonsdale201 and wp-agent-skills contributors | [MIT](plugins/vg-wordpress-toolkit/licenses/lonsdale.txt) | `7eac3b10c3b5ace12908c3616d3b3b985942d771` |
+| [wpultimatesecurity/wordpress-security-skills](https://github.com/wpultimatesecurity/wordpress-security-skills/tree/a0ba3ab3d524f033e2c985a771f22577b6f4bda8) | Rizvi | [MIT](plugins/vg-wordpress-toolkit/licenses/security.txt) | `a0ba3ab3d524f033e2c985a771f22577b6f4bda8` |
+
+The [source manifest](plugins/vg-wordpress-toolkit/sources.json) maps each adapted skill to the original directories. Vitaliy Galata maintains these adaptations, dated 2026-12-14. The GPL-derived instructions, selected references and Node source are distributed in editable form under GPL-2.0-or-later. The WordPress notice includes the full GPL v2 text. The WooCommerce license retains its historical notices. MIT notices cover the corresponding selected material.
+
+- WordPress Contributors document AI-assisted drafting and contributor review. We combined routing with project inspection, narrowed triggers, adapted three file readers and their shared traversal, selected references and folded PHPStan, Playground and wp-env into language and testing workflows. Upstream installation tools and automatic WP-CLI probes are excluded.
+- WooCommerce 11.3.2 contributed Store API conventions and product lookup guidance. Changes focus on public extension points, visibility and safe fixtures. No WooCommerce core checkout is required.
+- Soczó Kristóf's classic theme and ACF materials are grouped into topic references. We removed cross-package dependencies, fixed version assumptions and the ACF test plugin. No ACF PRO code or assets are bundled.
+- Rizvi's permission, nonce and file-upload checklists are scoped to WordPress UI operations. The package excludes runnable PHP examples and scanners.
+- The five original workflows cover store development, MySQL/MariaDB, Figma implementation, site migration and WordPress SEO. Their documentation sources are linked in the catalog.
+
+## VG Web Toolkit 0.1.0
+
+License copies for these skills are in their respective skill directories.
 
 | Upstream author or maintainer | Material | License copies |
 | --- | --- | --- |

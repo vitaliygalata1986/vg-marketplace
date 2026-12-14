@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.1.0
+## Unreleased
+
+- Register VG WordPress Toolkit 0.1.0 as an independent Productivity plugin with 19 skills. VG Web Toolkit remains at 0.1.0 with 23 skills.
+- Adapt WordPress, WooCommerce, classic theme, ACF and security guidance. Bundle source revisions, licenses and optional local inspectors with explicit project roots.
+- Add workflows for WooCommerce extensions, WordPress data, design implementation, migrations and SEO.
+- Document both plugins in English and Ukrainian at the repository root. Extend validation and add fixture and isolated Codex installation tests.
+
+## VG Web Toolkit 0.1.0
 
 - Added VG Marketplace and the VG Web Toolkit plugin for local Codex use.
 - Adapted code review, Git commits, and Playwright verification to the target repository's tools. Retained the Git standup workflow and Vercel's React performance guidance.

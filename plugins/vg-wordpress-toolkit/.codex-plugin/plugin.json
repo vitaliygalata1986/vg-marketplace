@@ -1,0 +1,16 @@
+{
+  "name": "vg-wordpress-toolkit",
+  "version": "0.1.0",
+  "description": "Develop and verify WordPress themes, plugins, ACF content, WooCommerce stores and APIs. Match each workflow to the site's architecture and installed tools.",
+  "author": {
+    "name": "Vitaliy Galata"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VG WordPress Toolkit",
+    "shortDescription": "Build, test and maintain WordPress sites",
+    "longDescription": "Turn designs into classic or block themes, model editable content, develop plugins and stores, and check PHP, MySQL, MariaDB, security, SEO, performance and site migrations.",
+    "developerName": "Vitaliy Galata",
+    "category": "Productivity"
+  }
+}
